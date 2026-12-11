@@ -35,15 +35,29 @@
 
 ## 📦 项目作品
 
-### 🐧 kunlun 测试平台
+### 🐧 蓬莱测试平台
 **服务器 / 存储整机 FCT 自动化测试平台** · `Python`
 
-双链路架构：FCT 单功能用例 + Kingkong(KK) 整机压测，SSH 长连接统一驱动 BMC / OS / 治具 PC，支持 SN 扫码绑定、物料归档与 JUnit + HTML 报告。
+面向产线整机测试场景，把「人工逐项点检 + 手工记录」转变为「一键下发 → 自动执行 → 自动出报告 → 单板可追溯」的闭环流程。
+
+**核心能力：**
+
+| 能力 | 实现方式 |
+|---|---|
+| 双链路编排 | 单入口 `run_test.py`，`--mode fct/kk/both` 切换 |
+| SSH 长连接 | 按 (host, port, user) 缓存连接，断线自动重建 |
+| 用例隔离 | 每用例独立子进程，超时强杀不拖垮整轮 |
+| SN 扫码绑定 | 校验 → 注入 FRU 字段 → 日志带 SN 前缀 |
+| 物料归档 | 单板 JSON + 汇总 CSV，形成可追溯档案 |
+| Web 平台 | 调试页 / 老化架看板 / 失败率统计 + 实时日志 |
+
+**技术栈：** `Python 3.9` · `paramiko` · `PyYAML` · `FastAPI + Uvicorn` · `SQLite` · 原生 JS 前端
 
 <p>
   <img src="https://img.shields.io/badge/Python-3.9-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/SSH-长连接-8A2BE2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Hardware-BMC%20%2F%20IPMI-555?style=flat-square" />
   <a href="https://github.com/ckwdawang/penglai-MOC-TestPlatform"><img src="https://img.shields.io/badge/Repository-查看仓库-181717?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
 
