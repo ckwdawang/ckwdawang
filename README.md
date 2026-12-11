@@ -17,6 +17,10 @@
 > AI 开发，助力实现自己的小心愿。
 
 <p>
+  <a href="https://ckwdawang.github.io" target="_blank"><img src="https://img.shields.io/badge/🖥️%20打开我的主页-ckwdawang.github.io-4A7FD6?style=for-the-badge" /></a>
+</p>
+
+<p>
   <img src="https://img.shields.io/badge/Shell-Zsh-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white" />
   <img src="https://img.shields.io/badge/OS-Linux%20%7C%20Windows-0078D6?style=flat-square&logo=linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Editor-VSCode-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
@@ -62,10 +66,10 @@ $ uptime
 
 ## 📦 $ ls ~/projects
 
-### 🐧 SMS-kunlun-MOC-TestPlatform
-**MOC 服务器硬件自动化测试平台** — `Python`
+### 🐧 kunlun 测试平台
+**服务器 / 存储整机 FCT 自动化测试平台** — `Python`
 
-> FCT 单功能用例 + Kingkong(KK) 整机压测双链路，SSH 长连接统一驱动 BMC / OS / 治具 PC，一键产出 HTML 测试报告与物料记录。
+> 双链路架构：FCT 单功能用例 + Kingkong(KK) 整机压测，SSH 长连接统一驱动 BMC / OS / 治具 PC，支持 SN 扫码绑定、物料归档与 JUnit + HTML 报告。
 
 ```text
 $ python run_test.py --mode both --suite v2.0
@@ -77,7 +81,7 @@ $ python run_test.py --mode both --suite v2.0
   <img src="https://img.shields.io/badge/Python-3.9-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SSH-长连接-8A2BE2?style=flat-square" />
   <img src="https://img.shields.io/badge/Hardware-BMC%20%2F%20IPMI-555?style=flat-square" />
-  <a href="https://github.com/ckwdawang/SMS-kunlun-MOC-TestPlatform"><img src="https://img.shields.io/badge/Repository-查看仓库-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/ckwdawang/penglai-MOC-TestPlatform"><img src="https://img.shields.io/badge/Repository-查看仓库-181717?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
 
 ### 🐟 Command-dafeiyudebug · 串口调试大肥鱼
@@ -118,8 +122,8 @@ $ dotnet run
 > 想一起写点有意思的东西？来找我聊 🌊
 
   GitHub    https://github.com/ckwdawang
-  邮箱      填上你的邮箱（可选）
-  博客      填上你的博客（可选）
+  邮箱      17262107043@163.com
+  主页      https://ckwdawang.github.io
 ```
 
 <p align="center">
